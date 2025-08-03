@@ -1,0 +1,39 @@
+.first-page{
+  text-align: center;
+  
+  margin: 200px auto 0px;
+  border: 1px solid #dededf;
+  max-width: 700px;
+  height: 300px;
+  max-height: 900px;
+  background-color: rgb(68, 89, 107);
+
+}
+body{
+  background-color: black;
+}
+.first-element{
+  color: rgb(230, 245, 245);
+  border: 5px solid #dededf;
+}
+.button-class{
+  text-align: center;
+  align-items: center;
+  position:absolute;
+  right:5px ;
+  left: 50px;
+  bottom: 550px;
+  
+  
+  
+}
+.text-class{
+  text-align: center;
+  align-items: center;
+  position:absolute;
+  right:5px ;
+  left: 50px;
+  bottom: 450px;
+  font-size: 30px;
+  color: aliceblue;
+}
